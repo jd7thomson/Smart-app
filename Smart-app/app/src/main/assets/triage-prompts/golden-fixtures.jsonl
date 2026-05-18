@@ -1,0 +1,20 @@
+{"input":"schedule lab review tomorrow 3pm for one hour","expected_kind":"EVENT","required_slots":["title","start"]}
+{"input":"lunch with Sarah Friday at noon at Pret","expected_kind":"EVENT","required_slots":["title","start","location"]}
+{"input":"remind me to buy resistance bands","expected_kind":"TASK","required_slots":["title"]}
+{"input":"need to email the landlord about the leak","expected_kind":"TASK","required_slots":["title"]}
+{"input":"I learned that VO2 max declines ~1% per year after age 30","expected_kind":"NOTE","required_slots":["body"]}
+{"input":"Coach Marcus said zone 2 should be 70% of weekly volume","expected_kind":"NOTE","required_slots":["body"]}
+{"input":"My resting HR yesterday was 52 bpm","expected_kind":"FACT","required_slots":["body"]}
+{"input":"what did I learn about VO2 max last week?","expected_kind":"QUERY","required_slots":["queryText"]}
+{"input":"when did I last meet with Marcus?","expected_kind":"QUERY","required_slots":["queryText"]}
+{"input":"tuesday 9am team standup recurring","expected_kind":"EVENT","required_slots":["title","start"]}
+{"input":"book dentist for next month","expected_kind":"TASK","required_slots":["title"]}
+{"input":"reading Karpathy's wiki gist — three layers raw/wiki/schema","expected_kind":"NOTE","required_slots":["body"]}
+{"input":"blood pressure 118 over 76 this morning","expected_kind":"FACT","required_slots":["body"]}
+{"input":"summarise my week","expected_kind":"QUERY","required_slots":["queryText"]}
+{"input":"call mum","expected_kind":"TASK","required_slots":["title"]}
+{"input":"3pm dr appointment tuesday","expected_kind":"EVENT","required_slots":["title","start"]}
+{"input":"interesting talk on graph rag — entry node via vector, traversal via graph","expected_kind":"NOTE","required_slots":["body"]}
+{"input":"how many calories did I track yesterday?","expected_kind":"QUERY","required_slots":["queryText"]}
+{"input":"max heart rate during 5k was 178","expected_kind":"FACT","required_slots":["body"]}
+{"input":"weekly review every sunday 9pm","expected_kind":"EVENT","required_slots":["title","start"]}

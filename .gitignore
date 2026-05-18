@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Build outputs
+build/
+*.apk
+*.aab
+
+# Node / Gradle local state
+node_modules/
+.gradle/
+local.properties
+
+# Smart-app local state (not in repo)
+.smart-app-local/
+IGNORABLE EXPLANATIONS/
+.superpowers/
